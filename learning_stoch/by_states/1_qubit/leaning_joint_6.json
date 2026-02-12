@@ -1,0 +1,136 @@
+{
+  "stamp": "data/uniform/5000000_10",
+  "Source data": "data/uniform/5000000_10",
+  "Plot directory": "result/paper_bio_cts/powell/joint_True_10000,60000/plot/",
+  "Classical bounds": [
+    0.03408511832646288,
+    0.03511526429732659,
+    0.03911735629698646,
+    0.044160785054127155,
+    0.0425180328258111,
+    0.03543169402150914,
+    0.03037002344700774,
+    0.026573770516131856,
+    0.02362112934767271
+  ],
+  "Obtained divergences": [
+    [
+      0.0414868767781592,
+      0.06583791436607934
+    ],
+    [
+      0.11124460541134307,
+      0.13665066354499705
+    ],
+    [
+      0.041496190597919515,
+      0.06582807103538893
+    ],
+    [
+      0.11168682041581228,
+      0.13576724560392492
+    ]
+  ],
+  "Memory size": 1,
+  "Output size": 1,
+  "History steps": 8,
+  "Future steps": 1,
+  "Test steps": 10,
+  "circuit": {
+    "info": [
+      "(structure: uni_2bit, size: 2, positions: [0, 1], arguments: {})"
+    ],
+    "gates": [
+      "Gate(RY, targets=[1], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRY, targets=[1], controls=[0], classical controls=None, control_value=None)",
+      "Gate(RZ, targets=[0], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRZ, targets=[0], controls=[1], classical controls=None, control_value=None)",
+      "Gate(RY, targets=[0], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRY, targets=[0], controls=[1], classical controls=None, control_value=None)",
+      "Gate(RZ, targets=[0], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRZ, targets=[0], controls=[1], classical controls=None, control_value=None)"
+    ]
+  },
+  "Full results": [
+    {
+      "diverge_rate": [
+        0.0414868767781592,
+        0.06583791436607934
+      ],
+      "opt_paras": [
+        6.235862384546566,
+        4.412253603612396,
+        9.939612987191843,
+        5.234525680520881,
+        0.9453157426765475,
+        7.3327522151720865,
+        -0.6266700268404172,
+        -1.26885596119836
+      ],
+      "opt_value": 0.026412615909561017,
+      "iterations": 20,
+      "time": 704.2467501163483
+    },
+    {
+      "diverge_rate": [
+        0.11124460541134307,
+        0.13665066354499705
+      ],
+      "opt_paras": [
+        7.825652357764889,
+        4.864259445675094,
+        2.045651430845525,
+        -0.42041909816230477,
+        4.25045385567183,
+        6.710879546487213,
+        6.642011265834869,
+        -0.9360980803240826
+      ],
+      "opt_value": 0.08028186530315388,
+      "iterations": 16,
+      "time": 562.6634814739227
+    },
+    {
+      "diverge_rate": [
+        0.041496190597919515,
+        0.06582807103538893
+      ],
+      "opt_paras": [
+        4.370286802302849,
+        1.9151199308490094,
+        0.38558316053282615,
+        2.8487837670662657,
+        0.9463851031444542,
+        3.3992526100665326,
+        -0.27069798439789294,
+        10.673353976913825
+      ],
+      "opt_value": 0.02651549541025935,
+      "iterations": 23,
+      "time": 798.4265587329865
+    },
+    {
+      "diverge_rate": [
+        0.11168682041581228,
+        0.13576724560392492
+      ],
+      "opt_paras": [
+        6.504264018223332,
+        1.3732174874084442,
+        5.49085310715764,
+        6.124593889628628,
+        2.108073018476021,
+        5.809235099997457,
+        1.226966530027235,
+        7.214792396135063
+      ],
+      "opt_value": 0.07998787707968578,
+      "iterations": 11,
+      "time": 392.3822138309479
+    }
+  ],
+  "Optimization": {
+    "method": "powell",
+    "tolerance": 0.0001
+  }
+}

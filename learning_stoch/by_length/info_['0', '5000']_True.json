@@ -1,0 +1,76 @@
+{
+  "Source data": "data/uniform/5000000_10/5",
+  "Plot directory": "result/uniform/plot/",
+  "Obtained divergences": [
+    [
+      0.05055798088780205,
+      0.17670163755677068
+    ],
+    [
+      0.08486859675261167,
+      0.1935457032556112
+    ]
+  ],
+  "Memory size": 2,
+  "Output size": 2,
+  "History steps": 8,
+  "Future steps": 1,
+  "circuit": {
+    "info": [
+      "(structure: uni_2bit, size: 2, positions: [0, 1], arguments: {})"
+    ],
+    "gates": [
+      "Gate(RY, targets=[1], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRY, targets=[1], controls=[0], classical controls=None, control_value=None)",
+      "Gate(RZ, targets=[0], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRZ, targets=[0], controls=[1], classical controls=None, control_value=None)",
+      "Gate(RY, targets=[0], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRY, targets=[0], controls=[1], classical controls=None, control_value=None)",
+      "Gate(RZ, targets=[0], controls=None, classical controls=None, control_value=None)",
+      "Gate(CRZ, targets=[0], controls=[1], classical controls=None, control_value=None)"
+    ]
+  },
+  "Full results": [
+    {
+      "diverge_rate": [
+        0.05055798088780205,
+        0.17670163755677068
+      ],
+      "opt_paras": [
+        6.420680465194691,
+        1.8721994588222275,
+        1.692340307971877,
+        2.0758468996582033,
+        5.186822717346695,
+        5.338649809246802,
+        4.716752815299838,
+        1.2965261807495159
+      ],
+      "opt_value": 0.07115478424265125,
+      "iterations": 11,
+      "time": 154.14472222328186
+    },
+    {
+      "diverge_rate": [
+        0.08486859675261167,
+        0.1935457032556112
+      ],
+      "opt_paras": [
+        8.276827833453126,
+        4.7220593714909604,
+        -23.526252290936686,
+        9.908195496801502,
+        1.0121260039130864,
+        7.630831923719308,
+        32.99805967700445,
+        7.668910161745466
+      ],
+      "opt_value": 0.07177087127117808,
+      "iterations": 41,
+      "time": 555.0980226993561
+    }
+  ],
+  "Optimization": {
+    "method": "powell"
+  }
+}
